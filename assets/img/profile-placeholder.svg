@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#203a46"/>
+  <circle cx="200" cy="200" r="133" fill="none" stroke="#e6b66e" stroke-width="1.5"/>
+  <circle cx="200" cy="200" r="115" fill="#294957"/>
+  <text x="196" y="229" text-anchor="middle" font-family="Georgia,serif" font-size="89" letter-spacing="-8" fill="#e6b66e">FM</text>
+  <path d="M169 253h62" stroke="#e6b66e" stroke-width="2" stroke-linecap="round"/>
+</svg>
